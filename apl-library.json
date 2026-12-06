@@ -1,0 +1,20 @@
+{
+  "name": "uiprotect",
+  "package": "uiprotect",
+  "version": "1.0.0",
+  "title": "مكتبة uiprotect — مكتبة uiprotect للغة APL للغة APL",
+  "description": "مكتبة uiprotect للغة APL. كلمات عربية للغة APL تلف حزمة uiprotect.",
+  "entry": "uiprotect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uiprotect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uiprotect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uiprotect"
+}
